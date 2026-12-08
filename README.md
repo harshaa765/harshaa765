@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Harshdeep+Sharma+%F0%9F%91%8B;Computational+Mechanics+Engineer;Physics-ML+%7C+FEM+Fracture+%7C+HPC;Building+bridges+between+Physics (Applied Mathematics)+%26+AI" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Harshdeep+Sharma+%F0%9F%91%8B;Computational+Mechanics+Engineer;Physics-ML+%7C+FEM+Fracture+%7C+HPC;Building+bridges+between+Physics and Applied Mathematics+%26+AI" alt="Typing SVG" />
 
 <br/>
 
